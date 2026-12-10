@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client'
+import { LabHelp } from './LabHelp'
 import { massesG, strings } from './physics/string'
 import { Bench } from './scene/Bench'
 import { Results, format } from './Results'
@@ -41,10 +42,9 @@ function App() {
   return (
     <main className="page" data-enter>
       <header className="page-header">
-        <div>
-          <p className="context">Виртуальная лаборатория</p>
-          <h1>Стоячие волны<br className="title-break" /> на струне</h1>
-        </div>
+        <p className="context">Виртуальная лаборатория</p>
+        <LabHelp />
+        <h1>Стоячие волны<br className="title-break" /> на струне</h1>
         <p className="purpose">Исследуй, как масса груза и толщина струны влияют на частоту колебаний.</p>
       </header>
       <section className="laboratory" aria-label="Лабораторная установка" data-moment="instrument">
